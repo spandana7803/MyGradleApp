@@ -8,7 +8,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'master', url: 'https://github.com/spandan7803/MyGradleApp.git'
+                git branch: 'master', url: 'https://github.com/spandana7803/MyGradleApp.git'
             }
         }
 
